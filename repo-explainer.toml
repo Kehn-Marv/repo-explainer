@@ -1,0 +1,10 @@
+# Repo Explainer Configuration File
+
+# Maximum length of README to send to Gemini (characters)
+readme_length = 8000
+
+# Enable caching of analysis results
+cache_enabled = true
+
+# Directory to store cache files
+cache_dir = ".cache"

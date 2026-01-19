@@ -1,0 +1,16 @@
+/target
+Cargo.lock
+
+# Environment variables
+.env
+.env.local
+
+# Cache directory
+.cache/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
